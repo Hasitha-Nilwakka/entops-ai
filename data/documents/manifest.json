@@ -1,0 +1,42 @@
+[
+  {
+    "filename": "company_handbook.md",
+    "source_path": "data/documents/company_handbook.md",
+    "title": "NordicWorks Group — Employee Company Handbook",
+    "department": "hr",
+    "classification": "internal",
+    "allowed_roles": ["employee"]
+  },
+  {
+    "filename": "sales_pricing_playbook.md",
+    "source_path": "data/documents/sales_pricing_playbook.md",
+    "title": "NordicWorks Group — Commercial Sales & Pricing Playbook (FY2026)",
+    "department": "sales",
+    "classification": "confidential",
+    "allowed_roles": ["sales", "management"]
+  },
+  {
+    "filename": "hr_compensation_policy.md",
+    "source_path": "data/documents/hr_compensation_policy.md",
+    "title": "NordicWorks Group — Compensation, Bonus & Executive Severance Policy (FY2026)",
+    "department": "hr",
+    "classification": "restricted",
+    "allowed_roles": ["hr", "management"]
+  },
+  {
+    "filename": "engineering_incident_runbook.md",
+    "source_path": "data/documents/engineering_incident_runbook.md",
+    "title": "NordicWorks Group — Engineering & Support Incident Runbook (NordOS & Field Hardware)",
+    "department": "engineering",
+    "classification": "confidential",
+    "allowed_roles": ["engineering", "support", "management"]
+  },
+  {
+    "filename": "management_board_strategy.md",
+    "source_path": "data/documents/management_board_strategy.md",
+    "title": "NordicWorks Group — Board of Directors Q4 2026 Strategic Plan & M&A Memorandum",
+    "department": "management",
+    "classification": "restricted",
+    "allowed_roles": ["management"]
+  }
+]
