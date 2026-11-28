@@ -1,0 +1,22 @@
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    container_name: entops-postgres
+    environment:
+      POSTGRES_USER: entops
+      POSTGRES_PASSWORD: entops_dev
+      POSTGRES_DB: entops
+    ports:
+      - "5433:5432"
+    volumes:
+      - entops-ai-db:/var/lib/postgresql/data
+    healthcheck:
+      test: [ "CMD-SHELL", "pg_isready -U entops -d entops" ]
+      interval: 5s
+      timeout: 30s
+      retries: 5
+      start_period: 30s
+    restart: unless-stopped
+
+volumes:
+  entops-ai-db:
